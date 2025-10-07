@@ -69,12 +69,4 @@ This will open a local Streamlit server in your browser. The app's UI allows you
 
 ## Optional improvements / next steps
 - Add a `requirements.txt` and a small script to create a reproducible virtual environment.
-- Add a small web form to let users upload their own model file.
-- Add unit tests for the data preparation pipeline.
 
-## License
-This project is provided as-is for educational use. Add a license file if you plan to publish or share the code more widely.
-
----
-
-If you'd like, I can also create a `requirements.txt`, add a short CONTRIBUTING guide, or package the app for deployment.
